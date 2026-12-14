@@ -1,0 +1,9 @@
+AcademyGaro includes the Python source and the following redistributable components.
+Python 3.12.8 embeddable distribution, Windows x64 (runtime/LICENSE.txt)
+https://www.python.org/downloads/release/python-3128/
+PyQt5 5.15.11, PyQt5-sip 12.20.1, PyQt5-Qt5 5.15.2 (selected Windows components)
+https://pypi.org/project/PyQt5/5.15.11/
+https://pypi.org/project/PyQt5-sip/12.20.1/
+https://download.qt.io/archive/qt/5.15/5.15.2/
+For license texts see the respective .dist-info folders and COPYING.txt.
+Simple Launcher (distlib w64), see Launcher-license.txt.

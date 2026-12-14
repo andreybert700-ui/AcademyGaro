@@ -1,0 +1,18 @@
+test_badphone (__main__.Checks.test_badphone) ... ok
+test_car (__main__.Checks.test_car) ... ok
+test_delete (__main__.Checks.test_delete) ... ok
+test_empty (__main__.Checks.test_empty) ... ok
+test_history (__main__.Checks.test_history) ... ok
+test_login (__main__.Checks.test_login) ... ok
+test_period (__main__.Checks.test_period) ... ok
+test_phone (__main__.Checks.test_phone) ... ok
+test_price (__main__.Checks.test_price) ... ok
+test_repeat (__main__.Checks.test_repeat) ... ok
+test_rollback (__main__.Checks.test_rollback) ... ok
+test_snapshot (__main__.Checks.test_snapshot) ... ok
+test_zero (__main__.Checks.test_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 5.496s
+
+OK

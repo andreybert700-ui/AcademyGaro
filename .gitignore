@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.sqlite*
+.build/
+build/
+dist/
+Garo/runtime/
+Garo/AcademyGaro.exe
+Garo/Start.cmd
+Garo-Windows.zip
